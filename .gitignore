@@ -26,3 +26,9 @@ dist/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Added by repository hygiene pass
+node_modules/
+coverage/
+*.log
+*.pyc
